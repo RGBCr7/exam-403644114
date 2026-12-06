@@ -19,3 +19,5 @@ def item_count(cart):
 
 def cheapest_price(prices):
     return min(prices.values())
+def apply_coupon(total, percent):
+    return round(total * (1 - percent / 100), 2)
